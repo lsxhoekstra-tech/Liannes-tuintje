@@ -39,23 +39,23 @@ Als laatste heb ik mijn eigen tekening van een metafoor gemaakt. Ik heb een hele
 ## Practicum: everything images
 
 Oefening 1:
-<img src="images/Fotopracticum.png">
+<img src="readme-images/Fotopracticum.png">
 Ik heb geleerd om fotos netter neer te zetten en ze te animeren.
 Oefening 2:
-<img src="images/Fotopracticum2.png">
+<img src="readme-images/Fotopracticum2.png">
 Ik heb geleerd om gifjes voor een tekst te zetten.
 
 Meer uitgewerktere schetsen
-<img src="images/meerschetsen.png">
+<img src="readme-images/meerschetsen.png">
 
 ## Practicum grid + media queries
 
 oefening 1:
-<img src="images/Dolore.png">
+<img src="readme-images/Dolore.png">
 oefening 2:
-<img src="images/nemo.png">
+<img src="readme-images/nemo.png">
 oefening 3:
-<img src="images/vissen.png">
+<img src="readme-images/vissen.png">
 
 ## Checkout 20 november
 
@@ -66,50 +66,50 @@ oefening 3:
 ## Practicum: kleuren en gradients:
 
 Opdracht 1: de zes gradients
-<img src="images/opdracht1.png">
+<img src="readme-images/opdracht1.png">
 Opdracht 2: vlaggen namaken
-<img src="images/vlaggen.png">
+<img src="readme-images/vlaggen.png">
 
 Mobile-first schetsen
-<img src="images/Schetsen.png">
+<img src="readme-images/Schetsen.png">
 
 Mini styleguide
-<img src="images/MiniStyleGuide.png">
+<img src="readme-images/MiniStyleGuide.png">
 
 Ik heb deze opdrachten gemaakt met code
 Tekst aanpassen in code
-<img src="images/letter.png">
+<img src="readme-images/letter.png">
 Website uitproberen
-<img src="images/kitties.png">
+<img src="readme-images/kitties.png">
 In codepen uitproberen met verschillende plaatjes namaken
-<img src="images/good.png">
-<img src="images/yougogirl.png">
-<img src="images/neon.png">
+<img src="readme-images/good.png">
+<img src="readme-images/yougogirl.png">
+<img src="readme-images/neon.png">
 
 ## Practicum licht&donker
 
 Hardlopers in donker, licht, groot en klein
-<img src="images/code.png">
+<img src="readme-images/code.png">
 Donker en licht thema
-<img src="images/light.png">
-<img src="images/dark.png">
+<img src="readme-images/light.png">
+<img src="readme-images/dark.png">
 website light en dark maken
-<img src="images/kat.png">
+<img src="readme-images/kat.png">
 
 Visual research
-<img src="images/concert.png">
+<img src="readme-images/concert.png">
 Woorden die bij de foto passen: Scherp, zwart-wit, druk
 
 Verzameling fotos met de juiste vibe
-<img src="images/foto.png">
+<img src="readme-images/foto.png">
 dingen die ik kan meenemen in mijn tuintje; Felle kleuren (lampen), Scherpe vormen, felle gradients, veel lagen en veel details, dikke lijnen en grote letters.
 
 Abstracte vertaling
-<img src="images/Posters.png">
+<img src="readme-images/Posters.png">
 Ik zie in deze posters voornamelijk felle kleuren en scherpe vormen terug, maar ook dikke zwarte lijnen en details en felle gradients zijn hier terug te vinden.
 
 Uitgangspunten voor schetsen
-<img src="images/Keuzeposters.png">
+<img src="readme-images/Keuzeposters.png">
 
 - De scherpe zwarte lijnen doen me denken aan elektrische gitaren, de felle kleuren en gradients aan de felle lampen bij concerten, maar ook aan al bestaande posters van rock/punk bands.
 - Ik zie eigenschappen als dikke letters, rechte lijnen, veel gradients en felle kleuren.
