@@ -1,9 +1,22 @@
 html {
   color-scheme: light dark;
+
   --achtergrond: light-dark(white, #1a1a1a);
+  --tekst: light-dark(black, white);
 }
+
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
+}
+
 body {
   background-color: var(--achtergrond);
+  color: var(--tekst);
+
   margin: 0;
   min-height: 100vh;
   position: relative;
@@ -40,16 +53,37 @@ section[aria-label="Posterwand"] figure:nth-of-type(1) {
   top: 10%;
   left: 8%;
 }
+html:has([value="light"]:checked) figure:nth-of-type(1) img {
+  content: url("../images/PosterORlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(1) img {
+  content: url("../images/PosterOR.png");
+}
 
 section[aria-label="Posterwand"] figure:nth-of-type(2) {
   top: 20%;
   left: 23%;
   width: 12%;
 }
+html:has([value="light"]:checked) figure:nth-of-type(2) img {
+  content: url("../images/PosterGDlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(2) img {
+  content: url("../images/PosterGD.png");
+}
 
 section[aria-label="Posterwand"] figure:nth-of-type(3) {
   top: 8%;
   left: 43%;
+}
+html:has([value="light"]:checked) figure:nth-of-type(3) img {
+  content: url("../images/PosterOffspringlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(3) img {
+  content: url("../images/PosterOffspring.png");
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(4) {
@@ -57,30 +91,72 @@ section[aria-label="Posterwand"] figure:nth-of-type(4) {
   left: 58%;
   width: 15%;
 }
+html:has([value="light"]:checked) figure:nth-of-type(4) img {
+  content: url("../images/PosterTOPlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(4) img {
+  content: url("../images/PosterTOP.png");
+}
 
 section[aria-label="Posterwand"] figure:nth-of-type(5) {
   top: 8%;
   right: 15%;
+}
+html:has([value="light"]:checked) figure:nth-of-type(5) img {
+  content: url("../images/PosterBillielight.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(5) img {
+  content: url("../images/PosterBE.png");
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(6) {
   top: 48%;
   left: 12%;
 }
+html:has([value="light"]:checked) figure:nth-of-type(6) img {
+  content: url("../images/PosterSumlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(6) img {
+  content: url("../images/PosterSum.png");
+}
 
 section[aria-label="Posterwand"] figure:nth-of-type(7) {
   top: 40%;
   left: 40%;
+}
+html:has([value="light"]:checked) figure:nth-of-type(7) img {
+  content: url("../images/PosterDClight.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(7) img {
+  content: url("../images/PosterDC.png");
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(8) {
   top: 65%;
   right: 10%;
 }
+html:has([value="light"]:checked) figure:nth-of-type(8) img {
+  content: url("../images/PosterAlicelicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(8) img {
+  content: url("../images/PosterAlice.png");
+}
 
 section[aria-label="Posterwand"] figure:nth-of-type(9) {
   top: 5%;
   left: 60%;
+}
+html:has([value="light"]:checked) figure:nth-of-type(9) img {
+  content: url("../images/PosterFFlicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(9) img {
+  content: url("../images/PosterFF.png");
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(10) {
@@ -89,8 +165,33 @@ section[aria-label="Posterwand"] figure:nth-of-type(10) {
   width: 9%;
   aspect-ratio: 1;
 }
+html:has([value="light"]:checked) figure:nth-of-type(10) img {
+  content: url("../images/PosterBlinklicht.png");
+}
+
+html:has([value="dark"]:checked) figure:nth-of-type(10) img {
+  content: url("../images/PosterBlink.png");
+}
 section[aria-label="Posterwand"] figure img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+header {
+  position: relative;
+  z-index: 2;
+  padding: 10px;
+}
+
+header form {
+  display: flex;
+  gap: 15px;
+}
+
+header label {
+  cursor: pointer;
+}
+
+header label:has(:checked) {
+  font-weight: bold;
 }

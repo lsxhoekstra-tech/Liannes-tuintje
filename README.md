@@ -1,4 +1,16 @@
-## Proces website update
+## Proces website update 29 November
+
+Ik ben verder gegaan met het werken aan mijn website in VS code - vandaag vooral gefocused op het maken van een light en dark theme. Ik heb hiervoor ChatGPT, Google en vooral de light en dark theme practicum gebruikt. Ik heb een drie buttons gebruikt om te kunnen switchen tussen auto, dark en light en vervolgens de achtergrond kleur en posters hierop aangepast. Alle posters zijn zowel in light theme als in dark theme gemaakt.
+
+Dark theme:
+<img src="readme-images/Donker.png">
+Light theme:
+<img src="readme-images/Licht.png">
+
+Ook ben ik verder gegaan met het uiteindelijke design voor de pop-up bedenken. Ik heb hiervoor een heel snel idee in illustrator gemaakt.
+<img src="readme-images/ProtoTOP.png">
+
+## Proces website update 27 November
 
 Voor mijn website ben ik begonnen met de basics waarin ik de posters heb gepositioneerd boven een bed, ook heb ik het bed zelf al neergezet en een zwarte achtergrond toegevoegd. Ik ben nu aan het werken in Dark-theme maar ik hou ook rekening met light theme.
 
@@ -18,7 +30,7 @@ Voor de volgende stap wil ik een pop-up toevoegen, maar dit lijkt nog erg lastig
 ### Retrospect
 
 Zelf Evaluatie - We hebben in de les geevalueerd op ons proces tot nu toe, dat is hieronder beschreven
-<img src="readme-images/IMG_6782 2.HEIC">
+<img src="readme-images/Zelfreflectie.HEIC">
 
 We hebben een aantal tekeningen beoordeeld gebaseerd op hoe goed ze passen bij de opdracht. Wij hebben de onderstaande beoordeling gemaakt, we hebben hierin gekeken in welke tekeningen goed gebruik gemaakt wordt van metaforen, hoeveel tekst ze hebben (niet te veel, niet te weinig) en ook een beetje op tekenskills.
 <img src="readme-images/Team.HEIC">
