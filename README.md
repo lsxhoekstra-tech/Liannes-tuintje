@@ -1,3 +1,19 @@
+## Les 30 November
+
+Opdracht over cookies op websites:
+<img src="readme-images/Cookiesaccept.HEIC">
+Opdracht over formulier toevoegen aan website
+<img src="readme-images/Formulier.png">
+
+## Proces website update 30 November
+
+Ik vond de achtergrond van mijn website saai dus ik heb in illustrator een lampjesslinger gemaakt, 1 in het geel voor de lightmode en 1 met kleurtjes voor de darkmode.
+<img src="readme-images/Lichtjeslicht.png">
+<img src="readme-images/Lichtjesdonker.png">
+
+Hierna kreeg ik feedback van een medeleerling over dat de slinger eigenlijk voor de posters moet vallen (want je plakt posters niet op een lichtslinger). Toen ik dit overigens wilde toevoegen viel de slinger te veel over de posters heen, ik heb dus de positie van de posters eenigszins aangepast.
+<img src="readme-images/Posterwissel.png">
+
 ## Proces website update 29 November
 
 Ik ben verder gegaan met het werken aan mijn website in VS code - vandaag vooral gefocused op het maken van een light en dark theme. Ik heb hiervoor ChatGPT, Google en vooral de light en dark theme practicum gebruikt. Ik heb een drie buttons gebruikt om te kunnen switchen tussen auto, dark en light en vervolgens de achtergrond kleur en posters hierop aangepast. Alle posters zijn zowel in light theme als in dark theme gemaakt.
@@ -8,7 +24,7 @@ Light theme:
 <img src="readme-images/Licht.png">
 
 Ook ben ik verder gegaan met het uiteindelijke design voor de pop-up bedenken. Ik heb hiervoor een heel snel idee in illustrator gemaakt.
-<img src="readme-images/ProtoTOP.png">
+<img src="readme-images/Licht.png">
 
 ## Proces website update 27 November
 
