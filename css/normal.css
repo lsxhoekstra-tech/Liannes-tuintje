@@ -38,6 +38,7 @@ body {
   height: auto;
 
   top: -5%;
+  z-index: 2;
 }
 html:has([value="dark"]:checked) .Slinger {
   content: url("../readme-images/Lichtslingerdonker.png");
@@ -61,8 +62,8 @@ section[aria-label="Posterwand"] figure {
   place-items: center;
 }
 section[aria-label="Posterwand"] figure:nth-of-type(1) {
-  top: 10%;
-  left: 8%;
+  top: 15%;
+  left: 5%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(1) img {
   content: url("../images/PosterORlicht.png");
@@ -73,8 +74,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(1) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(2) {
-  top: 20%;
-  left: 23%;
+  top: 50%;
+  left: 10%;
   width: 12%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(2) img {
@@ -86,8 +87,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(2) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(3) {
-  top: 8%;
-  left: 43%;
+  top: 13%;
+  left: 45%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(3) img {
   content: url("../images/PosterOffspringlicht.png");
@@ -98,8 +99,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(3) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(4) {
-  top: 35%;
-  left: 58%;
+  top: 32%;
+  left: 56%;
   width: 15%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(4) img {
@@ -111,8 +112,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(4) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(5) {
-  top: 8%;
-  right: 15%;
+  top: 27%;
+  right: 4%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(5) img {
   content: url("../images/PosterBillielight.png");
@@ -123,8 +124,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(5) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(6) {
-  top: 48%;
-  left: 12%;
+  top: 8%;
+  left: 23%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(6) img {
   content: url("../images/PosterSumlicht.png");
@@ -136,7 +137,7 @@ html:has([value="dark"]:checked) figure:nth-of-type(6) img {
 
 section[aria-label="Posterwand"] figure:nth-of-type(7) {
   top: 40%;
-  left: 40%;
+  left: 33%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(7) img {
   content: url("../images/PosterDClight.png");
@@ -147,8 +148,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(7) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(8) {
-  top: 65%;
-  right: 10%;
+  top: 72%;
+  right: 5%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(8) img {
   content: url("../images/PosterAlicelicht.png");
@@ -159,8 +160,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(8) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(9) {
-  top: 5%;
-  left: 60%;
+  top: 2%;
+  left: 75%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(9) img {
   content: url("../images/PosterFFlicht.png");
@@ -171,8 +172,8 @@ html:has([value="dark"]:checked) figure:nth-of-type(9) img {
 }
 
 section[aria-label="Posterwand"] figure:nth-of-type(10) {
-  top: 38%;
-  left: 82%;
+  top: 47%;
+  left: 75%;
   width: 9%;
   aspect-ratio: 1;
 }
@@ -190,7 +191,7 @@ section[aria-label="Posterwand"] figure img {
 }
 header {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   padding: 10px;
 }
 

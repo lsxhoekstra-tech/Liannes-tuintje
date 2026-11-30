@@ -1,3 +1,9 @@
+## Checkout maandag 30 November
+
+1. HTML-Elementen die een website makkelijker indelen voor schermlezers en toetsenbord gebruikers.
+2. Heading elementeln zijn de elementen die de hierarchie van tektsen in een website bepalen zoals h1, h2 etc. Ze horen op een oplopende volgorde genest te worden.
+3. Ik ben zelf niet bang voor cookies, ik accepteer alles en het kan mij eerlijk niet heel veel interesseren waar het heen gaat. Deze blik is niet veranderd.
+
 ## Les 30 November
 
 Opdracht over cookies op websites:
