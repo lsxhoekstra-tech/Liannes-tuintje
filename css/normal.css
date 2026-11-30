@@ -1,7 +1,7 @@
 html {
   color-scheme: light dark;
 
-  --achtergrond: light-dark(white, #1a1a1a);
+  --achtergrond: light-dark(white, black);
   --tekst: light-dark(black, white);
 }
 
@@ -30,6 +30,17 @@ body {
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
+}
+.Slinger {
+  position: absolute;
+
+  width: 100%;
+  height: auto;
+
+  top: -5%;
+}
+html:has([value="dark"]:checked) .Slinger {
+  content: url("../readme-images/Lichtslingerdonker.png");
 }
 section[aria-label="Posterwand"] {
   position: absolute;
