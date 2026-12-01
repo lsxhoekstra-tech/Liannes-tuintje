@@ -1,3 +1,17 @@
+## Practicum Formulieren
+
+Stap 1:
+Het begin van het maken van een formulier, hier was die nog erg lelijk en praktisch onbruikbaar.
+<img src="readme-images/form1.png">
+Stap 2:
+We hebben hier de form wat mooier gemaakt, mooie achtergrondkleur, betere hierarchie etc.
+<img src="readme-images/form2.png">
+Stap 3:
+Het formulier werkt nu ook goed, het kan valid en invalid zijn, de borderkleuren veranderen bij verschillende staten en er komen foutmeldingen als het incorrect is ingevuld.
+<img src="readme-images/form3.png">
+
+Ik heb het formulier nog niet uitgewerkt voor hoe het er op mijn website uit gaat zien, maar ik ga dit later wel alsnog verwerken, zodat de stijl overeenkomt met de stijl van mijn website.
+
 ## Checkout maandag 30 November
 
 1. HTML-Elementen die een website makkelijker indelen voor schermlezers en toetsenbord gebruikers.

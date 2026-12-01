@@ -39,7 +39,9 @@ body {
 
   top: -5%;
   z-index: 2;
+  pointer-events: none;
 }
+
 html:has([value="dark"]:checked) .Slinger {
   content: url("../readme-images/Lichtslingerdonker.png");
 }
@@ -68,7 +70,6 @@ section[aria-label="Posterwand"] figure:nth-of-type(1) {
 html:has([value="light"]:checked) figure:nth-of-type(1) img {
   content: url("../images/PosterORlicht.png");
 }
-
 html:has([value="dark"]:checked) figure:nth-of-type(1) img {
   content: url("../images/PosterOR.png");
 }
@@ -206,4 +207,21 @@ header label {
 
 header label:has(:checked) {
   font-weight: bold;
+}
+section[aria-label="Posterwand"] figure {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+html:has([value="dark"]:checked) section[aria-label="Posterwand"] figure:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px 4px rgba(255, 255, 255, 0.7);
+}
+
+html:has([value="light"]:checked)
+  section[aria-label="Posterwand"]
+  figure:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px 4px rgba(0, 0, 0, 0.5);
 }
