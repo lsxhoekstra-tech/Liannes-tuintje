@@ -1,63 +1,200 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Liannes tuintje</title>
     <link rel="stylesheet" href="css/normal.css" />
   </head>
+
   <body>
-    <header>
-      <form>
-        <label>
-          <input type="radio" name="thema" value="light" />
-          Light
-        </label>
+    <!-- PAGINA 1: SLAAPKAMER -->
+    <div class="kamer" id="kamer">
+      <header>
+        <form>
+          <label>
+            <input type="radio" name="thema" value="light" />
+            Light
+          </label>
 
-        <label>
-          <input type="radio" name="thema" value="dark" />
-          Dark
-        </label>
-      </form>
-    </header>
-    <img class="bed" src="images/bed.png" alt="Illustratie van een bed" />
-    <img
-      class="Slinger"
-      src="readme-images/Lichtslinger.png"
-      alt="Illustratie van een lichtslinger"
-    />
+          <label>
+            <input type="radio" name="thema" value="dark" checked />
+            Dark
+          </label>
+        </form>
+      </header>
 
-    <section aria-label="Posterwand">
-      <figure>
-        <img src="images/PosterOR.png" alt="Poster van Olivia Rodrigo" />
-      </figure>
-      <figure>
-        <img src="images/PosterGD.png" alt="Poster van Green Day" />
-      </figure>
-      <figure>
-        <img src="images/PosterOffspring.png" alt="Poster van The Offspring" />
-      </figure>
-      <figure>
-        <img src="images/PosterTOP.png" alt="Poster van Twenty One Pilots" />
-      </figure>
-      <figure>
-        <img src="images/PosterBE.png" alt="Poster van Billie Eilish" />
-      </figure>
-      <figure>
-        <img src="images/PosterSum.png" alt="Poster van Sum 41" />
-      </figure>
-      <figure>
-        <img src="images/PosterDC.png" alt="Poster van Fontaines DC" />
-      </figure>
-      <figure>
-        <img src="images/PosterAlice.png" alt="Poster van Alice Cooper" />
-      </figure>
-      <figure>
-        <img src="images/PosterFF.png" alt="Poster van Foo Fighters" />
-      </figure>
-      <figure>
-        <img src="images/PosterBlink.png" alt="Poster van Blink-182" />
-      </figure>
-    </section>
+      <img class="bed" src="images/bed.png" alt="Illustratie van een bed" />
+
+      <img
+        class="Slinger"
+        src="readme-images/Lichtslinger.png"
+        alt="Illustratie van een lichtslinger"
+      />
+
+      <section aria-label="Posterwand">
+        <figure>
+          <a href="#olivia">
+            <img src="images/PosterOR.png" alt="Poster van Olivia Rodrigo" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#greenday">
+            <img src="images/PosterGD.png" alt="Poster van Green Day" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#offspring">
+            <img
+              src="images/PosterOffspring.png"
+              alt="Poster van The Offspring"
+            />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#twentyonepilots">
+            <img
+              src="images/PosterTOP.png"
+              alt="Poster van Twenty One Pilots"
+            />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#billie">
+            <img src="images/PosterBE.png" alt="Poster van Billie Eilish" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#sum41">
+            <img src="images/PosterSum.png" alt="Poster van Sum 41" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#fontaines">
+            <img src="images/PosterDC.png" alt="Poster van Fontaines DC" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#alice">
+            <img src="images/PosterAlice.png" alt="Poster van Alice Cooper" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#foofighters">
+            <img src="images/PosterFF.png" alt="Poster van Foo Fighters" />
+          </a>
+        </figure>
+
+        <figure>
+          <a href="#blink">
+            <img src="images/PosterBlink.png" alt="Poster van Blink-182" />
+          </a>
+        </figure>
+      </section>
+    </div>
+
+    <!-- OR -->
+    <main>
+      <section class="artiest-pagina" id="olivia">
+        <h1>Olivia Rodrigo</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- GD -->
+      <section class="artiest-pagina" id="greenday">
+        <h1>Green Day</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- Offspring -->
+      <section class="artiest-pagina" id="offspring">
+        <h1>The Offspring</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- TOP -->
+      <section class="artiest-pagina" id="twentyonepilots">
+        <h1>Twenty One Pilots</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- BE -->
+      <section class="artiest-pagina" id="billie">
+        <h1>Billie Eilish</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- Sum -->
+      <section class="artiest-pagina" id="sum41">
+        <h1>Sum 41</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- DC -->
+      <section class="artiest-pagina" id="fontaines">
+        <h1>Fontaines D.C.</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- Alice -->
+      <section class="artiest-pagina" id="alice">
+        <h1>Alice Cooper</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- FF -->
+      <section class="artiest-pagina" id="foofighters">
+        <h1>Foo Fighters</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+
+      <!-- Blink -->
+      <section class="artiest-pagina" id="blink">
+        <h1>Blink-182</h1>
+        <a href="#kamer">Terug naar de posterwand ↑</a>
+      </section>
+      <section class="artiest-pagina formulier-pagina" id="formulier">
+        <h1>Contact</h1>
+        <form>
+          <fieldset>
+            <label>
+              Naam
+              <input type="text" name="naam" required />
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <label>
+              Email
+              <input type="email" name="mail" required />
+            </label>
+            <label>
+              Bericht
+              <textarea name="bericht" required></textarea>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Iedereen die dit met enige vriendelijkheid verzoekt heeft directe
+              toegang tot al mijn gegevens en mag dit ook doorverkopen aan
+              iedereen die hier behoefte aan heeft.
+            </label>
+            <label>
+              <input type="checkbox" checked />
+              Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+            </label>
+            <button>Versturen</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
   </body>
 </html>

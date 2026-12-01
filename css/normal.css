@@ -1,25 +1,26 @@
 html {
-  color-scheme: light dark;
-
-  --achtergrond: light-dark(white, black);
-  --tekst: light-dark(black, white);
+  color-scheme: dark;
+  --achtergrond: black;
+  --tekst: white;
 }
 
 html:has([value="light"]:checked) {
   color-scheme: light;
+  --achtergrond: white;
+  --tekst: black;
 }
 
 html:has([value="dark"]:checked) {
   color-scheme: dark;
+  --achtergrond: black;
+  --tekst: white;
 }
-
 body {
   background-color: var(--achtergrond);
   color: var(--tekst);
 
   margin: 0;
   min-height: 100vh;
-  position: relative;
 }
 .bed {
   position: absolute;
@@ -224,4 +225,149 @@ html:has([value="light"]:checked)
   figure:hover {
   transform: scale(1.1);
   box-shadow: 0 0 15px 4px rgba(0, 0, 0, 0.5);
+}
+
+html {
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.kamer {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+
+  overflow: hidden;
+}
+
+section[aria-label="Posterwand"] figure a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+section[aria-label="Posterwand"] figure:hover {
+  z-index: 4;
+}
+
+.artiest-pagina {
+  height: 100vh;
+  height: 100svh;
+  box-sizing: border-box;
+
+  background-color: var(--achtergrond);
+  color: var(--tekst);
+
+  padding: 40px;
+
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.artiest-pagina h1 {
+  margin: 0;
+
+  font-size: clamp(40px, 7vw, 100px);
+  font-weight: bold;
+}
+
+.artiest-pagina a {
+  color: var(--tekst);
+  font-size: 16px;
+}
+/* FORMULIER */
+html {
+  --bg-invalid: #0439d9;
+  --bg-valid: #0b8c07;
+  --highlight-valid: #0b8c07;
+  --highlight-invalid: #730c02;
+  --button-bg: #7404bf;
+  --button-hover-bg: #4e0290;
+}
+
+html:has([value="light"]:checked) {
+  --bg-invalid: #30dff2;
+  --bg-valid: #14f20c;
+  --highlight-valid: #14f20c;
+  --highlight-invalid: #f2e205;
+  --button-bg: #b963f2;
+  --button-hover-bg: #9146b5;
+}
+form {
+  max-width: 30em;
+}
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+textarea {
+  field-sizing: content;
+  min-height: 3lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+html {
+  font-family: system-ui;
+}
+input,
+textarea {
+  font: inherit;
+}
+fieldset {
+  border: none;
+  padding: 1em;
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+main form input:focus,
+main form textarea:focus,
+main form button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+main form input:hover,
+main form textarea:hover,
+main form button:hover {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+main form input:valid,
+main form textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+main form input:valid:focus,
+main form textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+main form button {
+  background-color: var(--button-bg);
+  border: none;
+  padding: 0.7em 1.5em;
+  font: inherit;
+  cursor: pointer;
+}
+
+main form button:hover {
+  background-color: var(--Button-hover-bg);
 }

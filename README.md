@@ -1,3 +1,15 @@
+## Proces website update 1 December
+
+Ik heb verder nagedacht over de beste uitvoering van mijn idee en ik kwam tot de conclusie dat de pop-ups moeilijk uit te voeren waren, en daarnaast waarschijnlijk ook niet heel mooi. Hierom heb ik ervoor gekozen om, in plaats van pop-ups, voor elke poster een aparte pagina te maken. Alles wordt nu dus een grote onepages, met anchors waarmee je door op een poster te klikken naar het juiste deel van de pagina komt. Dit heb ik als eerste in grote lijnen ontworpen in illustrator.
+<img src="readme-images/Illustratorplan.png">
+Om het duidelijk te maken dat de posters klikbaar zijn heb ik in de hoverstate ook een glow toegevoegd, en ervoor gezorgd dat de poster iets groter wordt.
+<img src="readme-images/Hoverstate.png">
+Toen dit allemaal klaar was ben ik begonnen met het maken van het nieuwe plan in VsCode. Elke pagina bestaat nu, en loopt vloeiend in elkaar over, met knop om terug te gaan naar het originele scherm. Overigens is het nog niet verder aangekleed, dit zal mijn volgende stap zijn.
+<img src="readme-images/Nieuwscherm.png">
+Als laatste heb ik de code van het formulieren practicum zo aangepast dat het formulier nu past bij de stijl van mijn website, en deze ook gelijk toegevoegd aan mijn website.
+<img src="readme-images/Contact.png">
+Alles wat ik vandaag heb toegevoegd werkt in zowel light mode als in dark mode.
+
 ## Practicum Formulieren
 
 Stap 1:
