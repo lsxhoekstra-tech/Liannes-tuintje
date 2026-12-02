@@ -1,8 +1,21 @@
+## Practicum Responsive grid + Grid areas
+
+Oefening 1
+<img src="readme-images/Gridenzo.png">
+Ik heb deze website responsive gemaakt, wanneer het beeld groter wordt komen er meer rijen.
+
+Oefening 2
+<img src="readme-images/collage.png">
+Ik heb hier hetzelfde gedaan als bij oefening 1, maar nu met nog meer mogelijkheden qua groottes.
+
+Oefening 3
+<img src="readme-images/slang.png">
+Ik heb een caard over een slang een andere layout gegeven waneer het scherm groter wordt. Dit is gedaan met grid-template-columns en grid-areas.
+
 ## Checkout woensdag 2 December
 
 1. Een uitleg in plaatjes die weergeven hoe de website gebruikt wordt.
 2. Manieren om gebruikers te 'manipuleren' om iets te doen. Zo bijvoorbeeld getimede aanbiedingen, teksten waarin staat dat er nog slecht 1 product over is of doorgestreepte oude prijzen.
-3. Het moet voor iedereen begrijpbaar zijn en duidelijk laten weten wat gedaan wordt met informatie.
 
 ## Les 2 december
 
