@@ -2,7 +2,11 @@
 <html lang="nl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      content="light dark"
+    />
     <title>Liannes tuintje</title>
     <link rel="stylesheet" href="css/normal.css" />
   </head>
@@ -35,7 +39,16 @@
       <section aria-label="Posterwand">
         <figure>
           <a href="#olivia">
-            <img src="images/PosterOR.png" alt="Poster van Bloodhound Gang" />
+            <picture>
+              <source
+                srcset="/images/posterOR.png"
+                media="(prefers-color-scheme: dark)"
+              />
+              <img
+                src="/images/PosterORlicht.png"
+                alt="Description of the image"
+              />
+            </picture>
           </a>
         </figure>
 

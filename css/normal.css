@@ -1,5 +1,5 @@
 html {
-  color-scheme: dark;
+  color-scheme: light dark;
   --achtergrond: black;
   --tekst: white;
 }
@@ -100,7 +100,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(3) {
   left: 45%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(3) img {
-  content: url("../images/PosterOffspringlicht.png");
+  content: url("../images/offspringLicht.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(3) img {
@@ -125,7 +125,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(5) {
   right: 4%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(5) img {
-  content: url("../images/PosterBillielight.png");
+  content: url("../images/PosterBillieLight.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(5) img {
@@ -149,7 +149,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(7) {
   left: 33%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(7) img {
-  content: url("../images/PosterDClight.png");
+  content: url("../images/PosterDCLight.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(7) img {
@@ -161,7 +161,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(8) {
   right: 5%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(8) img {
-  content: url("../images/PosterAlicelicht.png");
+  content: url("../images/PosterAliceLicht.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(8) img {
@@ -173,7 +173,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(9) {
   left: 75%;
 }
 html:has([value="light"]:checked) figure:nth-of-type(9) img {
-  content: url("../images/PosterFFlicht.png");
+  content: url("../images/PosterFFLicht.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(9) img {
@@ -187,7 +187,7 @@ section[aria-label="Posterwand"] figure:nth-of-type(10) {
   aspect-ratio: 1;
 }
 html:has([value="light"]:checked) figure:nth-of-type(10) img {
-  content: url("../images/PosterBlinklicht.png");
+  content: url("../images/PosterBlinkLicht.png");
 }
 
 html:has([value="dark"]:checked) figure:nth-of-type(10) img {
