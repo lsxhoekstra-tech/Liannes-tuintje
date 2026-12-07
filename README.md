@@ -1,3 +1,13 @@
+## Les 4 decemeber
+
+In de les hebben we een check gedaan op onze HTML. Ik had 1 error en heb deze aangepast.
+Ook hebben we een voortgangsgesprek gehad, hieruit heb ik de volgende feedback gehaald:
+
+- Maak de posters in een grid, in plaats van werken met procenten.
+- speel meer met de posters - draai er een paar, maar sommige wat geler of grijzer, plak een plakbandje etc.
+- beschrijf meer waarom je dingen zo doet in je read me, in plaats van alleen beschrijven wat je doet.
+- het katje op het bed moet snachts wakker worden, niet overdag.
+
 ## Practicum Responsive grid + Grid areas
 
 Oefening 1

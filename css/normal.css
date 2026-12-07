@@ -378,6 +378,104 @@ main form button {
 main form button:hover {
   background-color: var(--Button-hover-bg);
 }
+
+/* artiestenpaginas */
+
+/* algemeen */
 h1 {
   font-family: Impact, sans-serif;
 }
+h2 {
+  font-family: Impact, sans-serif;
+  font-size: 30px;
+}
+h3 {
+  font-family: arial, sans-serif;
+  font-size: 19px;
+}
+
+/* Bloodhoundgang */
+
+.BHG-PM {
+  position: absolute;
+  top: 30%;
+  left: 0;
+
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  z-index: 1;
+  list-style: none;
+}
+
+.BHG-PM img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.BHG {
+  position: absolute;
+  top: 24%;
+  left: 22%;
+
+  display: flex;
+  flex-direction: row;
+  gap: 3%;
+
+  width: 55%;
+  margin: 0;
+  padding: 0;
+
+  z-index: 2;
+  list-style: none;
+}
+
+.BHG li {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
+}
+
+.BHG li img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+.artiest-pagina {
+  position: relative;
+}
+.BHG-text h2 {
+  position: absolute;
+  font-family: Impact, sans-serif;
+
+  margin-left: 24em;
+  margin-top: 5em;
+}
+.BHG-text h3 {
+  position: absolute;
+  margin-left: 30em;
+  margin-top: 5em;
+  position: absolute;
+  top: 47%;
+  right: 4%;
+}
+
+.BHG-wrapped {
+  position: absolute;
+  bottom: 1%;
+  left: 9%;
+  display: flex;
+  gap: 5px;
+  list-style: none;
+}
+
+.BHG-wrapped img {
+  width: 15em;
+  height: auto;
+}
+
+/* Green Day */
