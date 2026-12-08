@@ -1,3 +1,44 @@
+## Practicum toegankelijkheid
+
+Oefening 1
+<img src="readme-images/Toetsen.png">
+Ik heb geleerd hoe ik een website toegankelijker maak voor mensen die het besturen met hun toetsenbord, zo hebben de focusstates een duidelijke outline en er is een 'direct naar inhoud' knop. Ik heb ook gelijk een hoverstate voor de linkjes toegeovegd.
+
+oefening 2
+Ik heb door de HTML aan te passen de website verbeterd voor mensen die voiceover gebruiken. Zo bijvoorbeeld de koppen beter leesbaar, het formulier beter te begrijpen en een list te maken van de linkjes.
+
+Oefening 3
+<img src="readme-images/Contrast.png">
+Ik heb de kleuren van de links en titel aangepast om het contrast te verbeteren.
+
+## Les 7 December
+
+Toetsenbord opdracht
+
+- op de eerste pagina is alles bereikbaar, maar op de artiestenpaginas niet meer.
+- Alles behalve de posters zijn in een logische volgorde.
+- er zijn geen verschillende states.
+- er is geen skip to content link
+  Screenreader opdracht
+
+- De kopjes komen goed tevoorschijn, maar er zitten ook dingen zoals 'terug naar posterwand' tussen die niet in het overzicht horen.
+- Alt teksten kunnen verbeterd.
+- Knoppen zijn niet toegevoegd aan het overzicht van de interactie elementen.
+- Benodigde info staat erin, maar opnieuw ook enige onnodige info.
+
+Biweekly geek
+in de les hebben we de biweekly geek gedaan, het werk dat ik met mijn groepje heb gedaan staat hieronder.
+<img src="readme-images/BG1.HEIC">
+<img src="readme-images/BG2.HEIC">
+
+## Proces website update 6 December
+
+Ik ben begonnen met het maken van de eerste artiestenpagina; die van Bloodhound Gang. Ik heb dit eerst in illustrator gemaakt omdat ik graag wilde weten hoe het eruit moest gaan zien, en zodat ik de teksten en fotos alvast klaar had staan. Ik heb een Pac-man achtergrondje toegevoegd, dit is geinspireerd door hun nummer 'Mope' waarin Pac-man geremixed wordt.
+<img src="readme-images/BHGAI.png">
+
+Na het maken van het ontwerp in illustrator heb ik het toegevoegd aan VSCode.
+<img src="readme-images/BHGWeb.png">
+
 ## Les 4 decemeber
 
 In de les hebben we een check gedaan op onze HTML. Ik had 1 error en heb deze aangepast.
