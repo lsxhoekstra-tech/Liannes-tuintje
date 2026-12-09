@@ -1,3 +1,24 @@
+## Checkout 9 december
+
+- Voor vrijdag wil ik de volgende dingen doen:
+  - De posters in een nette grid zetten
+  - toegankelijkheid verbeteren
+  - test doen om te kijken of mijn website aan de wet voldoet
+  - website code en uiterlijk netter maken
+
+## Proces website update 9 December
+
+Ik heb alle artiestenpagina's gemaakt. Hiervoor heb ik als eerste een ontwerp gemaakt die ook werkt voor alle andere pagina's, zodat ik dzelfde CSS overal kan gebruiken. Voor elke artiest heb ik een tekst geschreven en bijpassende foto's toegevoegd. Ik heb gelet op dat er de juiste witruimte zit tussen alle teksten en fotos. De layout is gemaakt met een grid, waarbij ik de titel en tekst onder elkaar heb gezet en de foto ernaast.
+
+Zoals hier te zien bevat elke pagina dus twee fotos, twee titels en twee teksten.
+<img src="readme-images/layoutdc.png">
+
+Ook heb ik een button toegevoegd met 'contact' zodat de bezoeker gelijk vanaf de eerste pagina naar het contactformulier kan navigeren. Deze button reageert ook op een hover.
+<img src="readme-images/contactbutton.png">
+
+Ten derde ben ik aan de slag gegaan om mijn website ook te laten werken op een telefoon. Hiervoor heb ik met een media querie ervoor gezorgd dat de fotos op een telefoon onder de tekst komen, in plaats van ernaast.
+<img src="readme-images/codemedia.png">
+
 ## Practicum toegankelijkheid
 
 Oefening 1

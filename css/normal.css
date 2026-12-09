@@ -479,39 +479,318 @@ h3 {
   height: auto;
 }
 
-/* Green Day */
-.GD1 {
+/* artietsen paginas */
+
+.GD1,
+.GD2,
+.Offspring1,
+.Offspring2,
+.TOP1,
+.TOP2,
+.Billie1,
+.Billie2,
+.Sum1,
+.Sum2,
+.DC1,
+.DC2,
+.Alice1,
+.Alice2,
+.FF1,
+.FF2,
+.Blink1 {
   width: 100%;
   margin: 0;
   padding: 0;
+  display: grid;
+  grid-template-rows: 4em 1fr;
+  column-gap: 2em;
+}
 
-  z-index: 1;
-  list-style: none;
-  display: flex;
+.GD1,
+.Offspring1,
+.TOP1,
+.Billie1,
+.Sum1,
+.DC1,
+.Alice1,
+.FF1,
+.Blink1 {
+  grid-template-columns: 1fr 1fr;
 }
-.GD1 h2 {
-  max-width: 60%;
-  margin: 0;
+
+.GD1 h2,
+.Offspring1 h2,
+.TOP1 h2,
+.Billie1 h2,
+.Sum1 h2,
+.DC1 h2,
+.Alice1 h2,
+.FF1 h2,
+.Blink1 h2,
+.GD1 p,
+.Offspring1 p,
+.TOP1 p,
+.Billie1 p,
+.Sum1 p,
+.DC1 p,
+.Alice1 p,
+.FF1 p,
+.Blink1 p {
+  grid-column: 1;
 }
-.GD1 p {
-  max-width: 60%;
-}
-.GD1 img {
-  max-width: 25%;
+
+.GD1 img,
+.Offspring1 img,
+.TOP1 img,
+.Billie1 img,
+.Sum1 img,
+.DC1 img,
+.Alice1 img,
+.FF1 img,
+.Blink1 img {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  max-width: 65%;
   height: auto;
   margin-left: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
-.GD2 {
-  width: 100%;
-  margin: 0;
-  padding: 0;
 
-  z-index: 1;
-  list-style: none;
+.GD2,
+.Offspring2,
+.TOP2,
+.Billie2,
+.Sum2,
+.DC2,
+.Alice2,
+.FF2 {
+  grid-template-columns: max-content 1fr;
 }
-.GD2 h2 {
+
+.GD2 h2,
+.Offspring2 h2,
+.TOP2 h2,
+.Billie2 h2,
+.Sum2 h2,
+.DC2 h2,
+.Alice2 h2,
+.FF2 h2,
+.GD2 p,
+.Offspring2 p,
+.TOP2 p,
+.Billie2 p,
+.Sum2 p,
+.DC2 p,
+.Alice2 p,
+.FF2 p {
+  grid-column: 2;
+  max-width: 65%;
 }
-.GD2 p {
+
+.GD2 img,
+.Offspring2 img,
+.TOP2 img,
+.Billie2 img,
+.Sum2 img,
+.DC2 img,
+.Alice2 img,
+.FF2 img {
+  grid-column: 1;
+  grid-row: 1 / -1;
+  width: 100%;
+  max-width: 20em;
+  height: auto;
+  margin-left: 0;
+  margin-right: auto;
 }
-.GD2 img {
+
+@media (max-width: 700px) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  .artiest-pagina {
+    height: auto;
+    min-height: 100svh;
+    padding: 20px;
+    scroll-snap-align: none;
+  }
+
+  .artiest-pagina h1 {
+    font-size: clamp(2.5em, 10vw, 4em);
+  }
+
+  /* BHG */
+  .BHG-PM {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .BHG {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .BHG-text {
+    position: relative;
+    margin: 20px 0;
+    padding: 0;
+  }
+
+  .BHG-text h2 {
+    position: static;
+    margin: 0 0 10px;
+  }
+
+  .BHG-text p {
+    position: static;
+    margin: 0;
+  }
+
+  .BHG-wrapped {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin: 20px 0;
+    padding: 0;
+  }
+
+  .BHG-wrapped img {
+    width: min(15em, 100%);
+  }
+
+  /* andere artiesten */
+  .GD1,
+  .GD2,
+  .Offspring1,
+  .Offspring2,
+  .TOP1,
+  .TOP2,
+  .Billie1,
+  .Billie2,
+  .Sum1,
+  .Sum2,
+  .DC1,
+  .DC2,
+  .Alice1,
+  .Alice2,
+  .FF1,
+  .FF2,
+  .Blink1 {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    row-gap: 10px;
+  }
+
+  .GD1 h2,
+  .GD2 h2,
+  .Offspring1 h2,
+  .Offspring2 h2,
+  .TOP1 h2,
+  .TOP2 h2,
+  .Billie1 h2,
+  .Billie2 h2,
+  .Sum1 h2,
+  .Sum2 h2,
+  .DC1 h2,
+  .DC2 h2,
+  .Alice1 h2,
+  .Alice2 h2,
+  .FF1 h2,
+  .FF2 h2,
+  .Blink1 h2 {
+    grid-row: 1;
+    grid-column: 1;
+    text-align: left;
+  }
+
+  .GD1 p,
+  .GD2 p,
+  .Offspring1 p,
+  .Offspring2 p,
+  .TOP1 p,
+  .TOP2 p,
+  .Billie1 p,
+  .Billie2 p,
+  .Sum1 p,
+  .Sum2 p,
+  .DC1 p,
+  .DC2 p,
+  .Alice1 p,
+  .Alice2 p,
+  .FF1 p,
+  .FF2 p,
+  .Blink1 p {
+    grid-row: 2;
+    grid-column: 1;
+    max-width: 100%;
+  }
+
+  .GD1 img,
+  .GD2 img,
+  .Offspring1 img,
+  .Offspring2 img,
+  .TOP1 img,
+  .TOP2 img,
+  .Billie1 img,
+  .Billie2 img,
+  .Sum1 img,
+  .Sum2 img,
+  .DC1 img,
+  .DC2 img,
+  .Alice1 img,
+  .Alice2 img,
+  .FF1 img,
+  .FF2 img,
+  .Blink1 img {
+    grid-row: 3;
+    grid-column: 1;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    transform: none;
+    margin: 0;
+  }
+
+  /* formulier */
+  .artiest-pagina form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  fieldset {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+.formulier-knop {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  padding: 10px 18px;
+  border: 1px solid currentColor;
+  color: var(--tekst);
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.formulier-knop:hover {
+  background-color: var(--tekst);
+  color: var(--achtergrond);
 }
