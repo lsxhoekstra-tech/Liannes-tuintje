@@ -8,12 +8,14 @@ html:has([value="light"]:checked) {
   color-scheme: light;
   --achtergrond: white;
   --tekst: black;
+  --focuskleur: #30dff2;
 }
 
 html:has([value="dark"]:checked) {
   color-scheme: dark;
   --achtergrond: black;
   --tekst: white;
+  --focuskleur: #730c02;
 }
 body {
   background-color: var(--achtergrond);
@@ -274,7 +276,7 @@ section[aria-label="Posterwand"] figure:hover {
   scroll-snap-stop: always;
 }
 
-.artiest-pagina h1 {
+.artiest-pagina h2 {
   margin: 0;
 
   font-size: 5em;
@@ -385,14 +387,14 @@ main form button:hover {
 .artiest-pagina {
   position: relative;
 }
-h1 {
+h2 {
   font-family: Impact, sans-serif;
 }
-h2 {
+h3 {
   font-family: Impact, sans-serif;
   font-size: 30px;
 }
-h3 {
+p {
   font-family: arial, sans-serif;
   font-size: 19px;
 }
@@ -449,17 +451,17 @@ h3 {
   object-fit: cover;
 }
 
-.BHG-text h2 {
+.BHG-text h3 {
   position: absolute;
   font-family: Impact, sans-serif;
 
-  margin-right: 15em;
+  margin-right: 16em;
   margin-top: 5em;
 }
 .BHG-text p {
   position: absolute;
   margin-right: 30em;
-  margin-top: 5em;
+  margin-top: 2.5em;
   position: absolute;
   top: 47%;
   left: 6%;
@@ -518,15 +520,15 @@ h3 {
   grid-template-columns: 1fr 1fr;
 }
 
-.GD1 h2,
-.Offspring1 h2,
-.TOP1 h2,
-.Billie1 h2,
-.Sum1 h2,
-.DC1 h2,
-.Alice1 h2,
-.FF1 h2,
-.Blink1 h2,
+.GD1 h3,
+.Offspring1 h3,
+.TOP1 h3,
+.Billie1 h3,
+.Sum1 h3,
+.DC1 h3,
+.Alice1 h3,
+.FF1 h3,
+.Blink1 h3,
 .GD1 p,
 .Offspring1 p,
 .TOP1 p,
@@ -568,14 +570,14 @@ h3 {
   grid-template-columns: max-content 1fr;
 }
 
-.GD2 h2,
-.Offspring2 h2,
-.TOP2 h2,
-.Billie2 h2,
-.Sum2 h2,
-.DC2 h2,
-.Alice2 h2,
-.FF2 h2,
+.GD2 h3,
+.Offspring2 h3,
+.TOP2 h3,
+.Billie2 h3,
+.Sum2 h3,
+.DC2 h3,
+.Alice2 h3,
+.FF2 h3,
 .GD2 p,
 .Offspring2 p,
 .TOP2 p,
@@ -617,7 +619,7 @@ h3 {
     scroll-snap-align: none;
   }
 
-  .artiest-pagina h1 {
+  .artiest-pagina h2 {
     font-size: clamp(2.5em, 10vw, 4em);
   }
 
@@ -646,7 +648,7 @@ h3 {
     padding: 0;
   }
 
-  .BHG-text h2 {
+  .BHG-text h3 {
     position: static;
     margin: 0 0 10px;
   }
@@ -691,23 +693,23 @@ h3 {
     row-gap: 10px;
   }
 
-  .GD1 h2,
-  .GD2 h2,
-  .Offspring1 h2,
-  .Offspring2 h2,
-  .TOP1 h2,
-  .TOP2 h2,
-  .Billie1 h2,
-  .Billie2 h2,
-  .Sum1 h2,
-  .Sum2 h2,
-  .DC1 h2,
-  .DC2 h2,
-  .Alice1 h2,
-  .Alice2 h2,
-  .FF1 h2,
-  .FF2 h2,
-  .Blink1 h2 {
+  .GD1 h3,
+  .GD2 h3,
+  .Offspring1 h3,
+  .Offspring2 h3,
+  .TOP1 h3,
+  .TOP2 h3,
+  .Billie1 h3,
+  .Billie2 h3,
+  .Sum1 h3,
+  .Sum2 h3,
+  .DC1 h3,
+  .DC2 h3,
+  .Alice1 h3,
+  .Alice2 h3,
+  .FF1 h3,
+  .FF2 h3,
+  .Blink1 h3 {
     grid-row: 1;
     grid-column: 1;
     text-align: left;
@@ -793,4 +795,28 @@ h3 {
 .formulier-knop:hover {
   background-color: var(--tekst);
   color: var(--achtergrond);
+}
+
+/*toegankelijkheid*/
+.skip-link {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 100;
+
+  padding: 12px 18px;
+  background-color: var(--tekst);
+  color: var(--achtergrond);
+
+  transform: translateY(-150%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+*:focus-visible {
+  outline: 3px solid var(--focuskleur);
+  outline-offset: 4px;
+}
+section[aria-label="Posterwand"] figure:has(a:focus-visible) {
+  filter: sepia(35%);
 }

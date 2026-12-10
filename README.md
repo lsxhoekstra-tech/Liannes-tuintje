@@ -1,3 +1,19 @@
+## Proces website update 10 December
+
+Ik heb vandaag de focus gelegd op toegankelijkheid. Hiervoor heb ik de volgende dingen toegevoegd of veranderd:
+
+- Een skip-link om direct naar de posters te gaan, zonder light-dark mode en contact eerst op te noemen, hierdoor kan een toetsenbord of voiceovergebruiker makkelijk naar de posters zonder extra tijd te besteden
+  <img src="readme-images/skiplink.png">
+
+- een randje om elementen waneer deze een focus hebben, dit maakt het duidelijker voor de toetsenbord of voiceovergebruiker om te zien welk element de focus heeft. In de light mode is deze cyaan en in de dark mode donkerrood. Wanneer een poster geselecteerd is wordt deze een beetje vergeeld, dit is niet perse voor makkelijker gebruik, maar meer gewoon als extraatje. Het geeft het idee van 'je gaat hier overheen, dus het verouderd."
+  <img src="readme-images/veroudering.png">
+
+- Links hebben een aria-label zodat de voiceover geen lange teksten zegt die overbodig zijn. Hierdoor weet de voiceover gebruiker sneller waar die zich bevind.
+
+- Ul's hebben de role 'presentation' gekregen, dit is zodat de voiceover niet zegt 'lijst met twee elementen' maar gewoon de altteksten van fotos opleest. Dit is voor de voiceovergebruiker overzichtelijker en makkelijker te begrijpen.
+
+- Sommige titels en kopjes hebben engels als taal gekregen, zodat artiesten namen of quotes correct uitgesproken worden. Helaas kreeg ik het nog niet voor elkaar om dit ook voor woorden middenin een tekst te doen, dus dit wil ik later nog regelen.
+
 ## Checkout 9 december
 
 - Voor vrijdag wil ik de volgende dingen doen:
