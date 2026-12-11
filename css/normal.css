@@ -57,26 +57,123 @@ html:has([value="dark"]:checked) .Slinger {
 }
 section[aria-label="Posterwand"] {
   position: absolute;
-  inset: 0;
+  top: 10%;
+  left: 15%;
+  width: 70%;
+  height: 45%;
   z-index: 1;
 }
 
 section[aria-label="Posterwand"] figure {
-  position: absolute;
   margin: 0;
 
   background-color: #d8d0bd;
 
-  width: 9%;
   aspect-ratio: 3 / 4;
-
+}
+section[aria-label="Posterwand"] {
   display: grid;
   place-items: center;
+  display: grid;
+  gap: 1em;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-areas:
+    ". gd . billie . alice ."
+    "bhg gd top billie dc alice blink"
+    "bhg offspring top sum dc ff blink"
+    ". offspring . sum . ff .";
 }
+@media (max-width: 1000px) {
+  .kamer {
+    overflow: visible;
+  }
+
+  section[aria-label="Posterwand"] {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+
+    gap: 1em;
+
+    grid-template-areas:
+      "bhg gd offspring"
+      "top billie sum"
+      "dc alice ff"
+      "blink . .";
+  }
+
+  section[aria-label="Posterwand"] figure {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+  }
+}
+@media (max-width: 700px) {
+  .kamer {
+    overflow: visible;
+  }
+
+  section[aria-label="Posterwand"] {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(5, auto);
+
+    gap: 1em;
+
+    grid-template-areas:
+      "bhg gd"
+      "offspring top"
+      "billie sum"
+      "dc alice"
+      "ff blink";
+  }
+}
+
 section[aria-label="Posterwand"] figure:nth-of-type(1) {
-  top: 15%;
-  left: 5%;
+  grid-area: bhg;
 }
+section[aria-label="Posterwand"] figure:nth-of-type(2) {
+  grid-area: gd;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(3) {
+  grid-area: offspring;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(4) {
+  grid-area: top;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(5) {
+  grid-area: billie;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(6) {
+  grid-area: sum;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(7) {
+  grid-area: dc;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(8) {
+  grid-area: alice;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(9) {
+  grid-area: ff;
+}
+section[aria-label="Posterwand"] figure:nth-of-type(10) {
+  grid-area: blink;
+}
+
 html:has([value="light"]:checked) figure:nth-of-type(1) img {
   content: url("../images/PosterORLicht.png");
 }
@@ -84,11 +181,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(1) img {
   content: url("../images/PosterOR.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(2) {
-  top: 50%;
-  left: 7%;
-  width: 12%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(2) img {
   content: url("../images/PosterGDlicht.png");
 }
@@ -97,10 +189,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(2) img {
   content: url("../images/PosterGD.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(3) {
-  top: 13%;
-  left: 45%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(3) img {
   content: url("../images/offspringLicht.png");
 }
@@ -109,11 +197,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(3) img {
   content: url("../images/PosterOffspring.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(4) {
-  top: 32%;
-  left: 56%;
-  width: 15%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(4) img {
   content: url("../images/PosterTOPlicht.png");
 }
@@ -122,10 +205,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(4) img {
   content: url("../images/PosterTOP.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(5) {
-  top: 27%;
-  right: 4%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(5) img {
   content: url("../images/PosterBillieLight.png");
 }
@@ -134,10 +213,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(5) img {
   content: url("../images/PosterBE.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(6) {
-  top: 8%;
-  left: 23%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(6) img {
   content: url("../images/PosterSumlicht.png");
 }
@@ -146,10 +221,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(6) img {
   content: url("../images/PosterSum.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(7) {
-  top: 40%;
-  left: 33%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(7) img {
   content: url("../images/PosterDCLight.png");
 }
@@ -158,10 +229,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(7) img {
   content: url("../images/PosterDC.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(8) {
-  top: 72%;
-  right: 5%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(8) img {
   content: url("../images/PosterAliceLicht.png");
 }
@@ -170,10 +237,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(8) img {
   content: url("../images/PosterAlice.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(9) {
-  top: 2%;
-  left: 75%;
-}
 html:has([value="light"]:checked) figure:nth-of-type(9) img {
   content: url("../images/PosterFFLicht.png");
 }
@@ -182,12 +245,6 @@ html:has([value="dark"]:checked) figure:nth-of-type(9) img {
   content: url("../images/PosterFF.png");
 }
 
-section[aria-label="Posterwand"] figure:nth-of-type(10) {
-  top: 47%;
-  left: 75%;
-  width: 9%;
-  aspect-ratio: 1;
-}
 html:has([value="light"]:checked) figure:nth-of-type(10) img {
   content: url("../images/PosterBlinkLicht.png");
 }
@@ -195,6 +252,7 @@ html:has([value="light"]:checked) figure:nth-of-type(10) img {
 html:has([value="dark"]:checked) figure:nth-of-type(10) img {
   content: url("../images/PosterBlink.png");
 }
+
 section[aria-label="Posterwand"] figure img {
   width: 100%;
   height: 100%;
@@ -243,12 +301,10 @@ html {
 
 .kamer {
   position: relative;
-  height: 100vh;
-  height: 100svh;
-
+  min-height: 100vh;
+  min-height: 100svh;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-
   overflow: hidden;
 }
 
@@ -799,20 +855,20 @@ p {
 
 /*toegankelijkheid*/
 .skip-link {
-  position: absolute;
+  position: fixed;
   top: 10px;
   left: 10px;
   z-index: 100;
-
   padding: 12px 18px;
-  background-color: var(--tekst);
-  color: var(--achtergrond);
-
-  transform: translateY(-150%);
+  background-color: var(--achtergrond);
+  color: var(--tekst);
+  transform: translateY(-200%);
 }
+
 .skip-link:focus {
   transform: translateY(0);
 }
+
 *:focus-visible {
   outline: 3px solid var(--focuskleur);
   outline-offset: 4px;

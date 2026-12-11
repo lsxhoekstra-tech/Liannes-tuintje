@@ -1,3 +1,11 @@
+## les 11 December
+
+Ik heb de zelfreflectie gedaan die we in de les hebben gekregen.
+<img src="readme-images/zelfding.HEIC">
+
+We hebben weer een retrospect gedaan. Voor het metafoor heb ik en marathon gemaakt, de finish is in zicht maar ik lig al op de grond.
+<img src= readme-images/retroding.png>
+
 ## Proces website update 10 December
 
 Ik heb vandaag de focus gelegd op toegankelijkheid. Hiervoor heb ik de volgende dingen toegevoegd of veranderd:
