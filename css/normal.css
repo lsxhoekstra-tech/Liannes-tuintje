@@ -8,14 +8,14 @@ html:has([value="light"]:checked) {
   color-scheme: light;
   --achtergrond: white;
   --tekst: black;
-  --focuskleur: #30dff2;
+  --focuskleur: lightgreen;
 }
 
 html:has([value="dark"]:checked) {
   color-scheme: dark;
   --achtergrond: black;
   --tekst: white;
-  --focuskleur: #730c02;
+  --focuskleur: hotpink;
 }
 body {
   background-color: var(--achtergrond);
@@ -875,4 +875,8 @@ p {
 }
 section[aria-label="Posterwand"] figure:has(a:focus-visible) {
   filter: sepia(35%);
+}
+::selection {
+  background-color: var(--focuskleur);
+  color: var(--tekst);
 }

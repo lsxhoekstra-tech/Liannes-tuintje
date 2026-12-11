@@ -1,3 +1,25 @@
+## Proces website update
+
+Ik heb de posters in een grid gezet. Eerst waren alle posters met percentages verdeeld over het scherm. Ik heb feedback van een docent gekregen dat een grid beter zou werken, dit is netter en werkt beter voor verschillende schermgroottes. Ik heb dus drie varianten gemaakt, voor 700px of kleiner, tussen 700 en 1000px en groter dan 1000px schermen. Hiervoor heb ik een grid gebruikt met met grid areas het per scherm aangepast.
+
+Voor 700px en kleiner:
+<img src="readme-images/drierijen.png">
+
+Voor tussen 700px en 1000px:
+<img src="readme-images/tweerijen.png">
+
+voor 1000px en groter:
+<img src="readme-images/volledig.png">
+
+Eerst heb ik in illustrator een layout gemaakt zodat ik wist waar de posters moesten komen en hoeveel rijen en kolommen ik moest hebben daarvoor.
+<img src="readme-images/illustratorlayout.png">
+
+Ook heb ik de kleur aangepast voor wanneer een tekst geselecteerd is. In de light mode is dit lichtgroen en in de darkmode roze. Dit zorgt voor een verbeterd contrast.
+<img src="readme-images/Selectie.png">
+
+Een medeleerlingen gaf met de feedback dat het contrast van mijn focuskleur op mijn achtergrond niet goed was. Hierom heb ik dit naar een fellere kleur aangepast van donkerrood naar roze in darkmode en van lichtblauw naar donkerroze in light mode.
+<img src="readme-images/Rozeding.png">
+
 ## les 11 December
 
 Ik heb de zelfreflectie gedaan die we in de les hebben gekregen.
