@@ -1,0 +1,139 @@
+/* MARK: vrij algemeen */
+@font-face {
+  font-family: "Seraphs";
+  src: url("../fonts/SeraphsVF.woff2") format("woff2");
+}
+body {
+  font-family: "Seraphs";
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 0;
+}
+span {
+  display: block;
+}
+h1 {
+  font-size: 1em;
+  text-align: left;
+}
+p {
+  line-height: 1.5;
+}
+/* MARK: intergalactic */
+h2 {
+  text-align: center;
+  font-variation-settings:
+    "wght" 151,
+    "SRFS" 60;
+}
+.planetary {
+  letter-spacing: 0.5em;
+}
+/* MARK: eerste deel */
+.einde {
+  display: inline;
+  font-size: 2em;
+  letter-spacing: 0.2em;
+  font-variation-settings:
+    "wght" 146,
+    "SRFS" 60;
+  margin: 0.2em;
+}
+.fam {
+  font-variation-settings:
+    "wght" 140,
+    "SRFS" 40;
+  display: inline;
+  letter-spacing: 0.1em;
+}
+.shoes {
+  margin: 0.5em;
+  word-spacing: 0.5em;
+  display: inline;
+}
+.spread {
+  display: inline;
+  letter-spacing: 0.2em;
+}
+.shock {
+  font-size: 2.5em;
+  letter-spacing: 1em;
+  text-align: center;
+  margin: 1em;
+  font-variation-settings:
+    "wght" 151,
+    "SRFS" 60;
+}
+.links {
+  text-align: right;
+}
+.rechts {
+  text-align: right;
+}
+.middel {
+  text-align: right;
+  margin: 1.5em;
+}
+/* MARK: tweede deel */
+.tweede {
+  word-spacing: 1em;
+  text-align: center;
+  line-height: 2;
+}
+.echo {
+  font-size: 1.5em;
+  opacity: 50%;
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 40;
+}
+.laatste {
+  text-align: center;
+}
+
+/* MARK: mmm drop */
+.mmm {
+  text-align: center;
+  line-height: 6;
+  font-size: 0.9em;
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 37;
+}
+.drop {
+  letter-spacing: 1em;
+  font-size: 1.5em;
+  text-align: center;
+  font-variation-settings:
+    "wght" 147,
+    "SRFS" 40;
+}
+/* MARK: Grotere schermen */
+@media (min-width: 1000px) {
+  p {
+    width: 60%;
+    margin: auto;
+    font-size: 1.3em;
+  }
+}
+@media (min-width: 700px) and (max-width: 999px) {
+  p {
+    width: 70%;
+    margin: auto;
+    font-size: 1.1em;
+  }
+}
+/* MARK: terugknop*/
+.terug {
+  display: inline-block;
+  color: black;
+  text-decoration: none;
+  border: 2px solid black;
+  padding: 0.6em 1em;
+  border-radius: 0;
+}
+
+.terug:hover {
+  background-color: black;
+  color: white;
+}

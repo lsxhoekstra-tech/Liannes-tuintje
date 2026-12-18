@@ -145,27 +145,34 @@ section[aria-label="Posterwand"] {
 
 section[aria-label="Posterwand"] figure:nth-of-type(1) {
   grid-area: bhg;
+  transform: rotate(4deg) translateY(-12px);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(2) {
   grid-area: gd;
 }
 section[aria-label="Posterwand"] figure:nth-of-type(3) {
   grid-area: offspring;
+  transform: translatex(-10px);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(4) {
   grid-area: top;
+  transform: translateY(-15px);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(5) {
   grid-area: billie;
+  transform: translateY(-15px);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(6) {
   grid-area: sum;
+  transform: rotate(-3deg);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(7) {
   grid-area: dc;
+  transform: translateY(15px) translateX(7px);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(8) {
   grid-area: alice;
+  transform: rotate(3deg);
 }
 section[aria-label="Posterwand"] figure:nth-of-type(9) {
   grid-area: ff;
@@ -879,4 +886,22 @@ section[aria-label="Posterwand"] figure:has(a:focus-visible) {
 ::selection {
   background-color: var(--focuskleur);
   color: var(--tekst);
+}
+
+/* songtekst*/
+.songtekst {
+  display: inline-block;
+  color: var(--tekst);
+  text-decoration: none;
+  border: 2px solid var(--tekst);
+  padding: 0.6em 1em;
+  border-radius: 0;
+  margin-bottom: 0.5em;
+  margin-left: 0.5em;
+  margin-top: -1.2em;
+}
+
+.songtekst:hover {
+  background-color: var(--tekst);
+  color: var(--achtergrond);
 }

@@ -1,4 +1,71 @@
-## Proces website update
+## Proces website update 17 December
+
+Een van mijn eerder benoemde feedbackpunten was om de posterwand wat levender te maken door sommige posters te draaien of met translate was te verplaatsen. Dit heb ik gedaan, maar in kleinere schermen functioneerd het nog niet helemaal want sommige posters vallen nu een beetje over elkaar heen. Hier wil ik dus nog aan werken.
+
+<img src="readme-images/Shuinewand.png">
+
+## Proces typografie opdracht 17 December
+
+Ik heb feedback gekregen van een docent. Hij vond dat de laatste, grotere woorden in het eerste deel van mijn typografie opdracht statischer klinker in het nummer, en dat het hierom beter zou zijn als ze onder elkaar staan, in plaats van links en dan weer rechts. Hier ben ik het mee eens dus dit heb ik aangepast in mijn opdracht.
+
+<img src="readme-images/onderelkaar.png">
+
+Ook heb ik een link gemaakt die je van mijn website naar mijn songtekst en weer terug stuurt. Ook heb ik deze vorm gegeven zoals de andere knoppen op mijn website.
+
+<img src="readme-images/Naarsongtekst.png">
+
+## Checkout 16 December
+
+1. Om orde toe te voegen aan je werk en zodat de gebruiker makkelijk de route van de ontwerper begrijpt.
+2. Goede hiërarchie, goed contrast en coherentie.
+3. Genoeg om het interessant te maken.
+
+## Proces typografie opdracht 16 December
+
+In de les hebben we geleerd over hoe het lettertype die we hebben gekregen voor de opdracht kan worden omgezet in verschillende varianten ervan, zo kan seraphs bijvoorbeeld op heel veel manieren vervormd worden. Ik heb dit vervolgens verwerkt in mijn typografie opdracht, waarbij ik sommige woorden een hogere weight of serifs heb gegeven.
+
+## Proces typografie opdracht 14 Dec
+
+Ik heb mijn tien schetsen gecombineerd tot een uiteindelijke schets. De intergalactic planetary heb ik zo gedaan omdat het in het nummer heel aanwezig is, planetary wordt iets langzamer gezegd dus daarom heb ik die wat uitgerekt. Het is in hoofdletters omdat het vrij hard is. Bij het eerste stukje heb ik steeds de laatste woorden wat groter gemaakt omdat die wat harder gezongen worden. "Shock" word het allerhardste gezongen dus die is het grootste. Bij het tweede stukje zit er een soort echo in elke zin, deze heb ik groot gezet omdat ze best wel geschreeuwd worden, en achter de rest van de tekst omdat het een soort 'achtergrond' sound is. De laatste paar zinnen worden heel haperig gezongen, niet heel vloeiend dus ik heb de woorden hier verder uit elkaar gezet. Als laatste is de "mmmm" heel vloeiend en de 'drop' vrij langzaam, hierom heb ik de letters hier weer uit elkaar gehaald.
+<img src="readme-images/Aantekeningen.png">
+
+Vervolgens ben ik het gaan maken met HTML en CSS. Ik heb het vrij precies overgenomen vanaf mijn schets, maar tijdens het werken en ondertussen het nummer nog eens luisteren kwam ik nog op wat aanpassingen. "planetary" is nog verder uitgerekt, omdat ik dit goed terughoorde. De echos staan nu onder in plaats van achter de tekst, dit is omdat het echt aan het einde van de zin wordt gezongen, en niet tijdens. de "mmm" heb ik kleiner gemaakt omdat het klein wordt gezongen en de drop heeft geen extra letters omdat ik die eigenlijk ook niet echt hoorde.
+<img src="readme-images/IntergalacticV1.png">
+
+## Checkout 14 December
+
+1. Niet benoemd in de les.
+2. De ideale regellengte is tussen de 40 en 60 karakters, zo is het niet te wijd waardoor het lastig te lezen wordt maar ook niet te kort.
+3. Ik zou grootte gebruiken omdat je hiermee heel erg de nadruk op bepaalde woorden kan leggen en ook woorden 'onbelangrijk' kan laten lijken door ze heel klein te maken.
+
+## Les 14 December
+
+In de les hebben we geleerd over typografie en hoe dit ritmes kan laten zien in een tekst. We hebben de opdracht gekregen om een nummer zelf in tekst vorm te geven gebaseerd op hoe het klinkt. Ik heb gekozen voor het nummer 'intergalactic' van Beastie Boys. Ik heb hiervoor gekozen omdat het ten eerste past bij mijn woorden 'scherp en druk' er is erg veel tekst dat snel voorbij komt. Ook vind ik het nummer zelf ook al lang erg leuk, wat uiteindelijk het thema van mijn website is (muziek die ik leuk vind). Ook lijkt de stijl heel erg op Bloodhound gang, 1 van mijn favoriete bands die in de website staat. Ik heb de volgende tien schetsen gemaakt gebaseerd op hoe ik het nummer hoor.
+<img src="readme-images/Schetsendec14.png">
+
+Hierna heb ik de schetsen besproken met een medeleerling, deze heeft de volgende feedback gegeven:
+
+- Het woord "drop" in schets 1 is interessant vormgegeven.
+- De lagen in schets 5 geven een goed contrast.
+- schets 7 past bij de stijl van het nummer en is zijn favoriet.
+
+Ik neem graag punt 1 en 2 mee in mijn uiteindelijke werk, punt drie ben ik niet helemaal mee eens omdat ik vind dat de ronde vormen niet echt passen bij dit 'scherpe' nummer.
+
+## Feedback voortgangsgesprek 11 December
+
+Ik heb een voortgangsgesprek gehad waarbij ik de volgende feedback heb gekregen:
+
+- De posters staan nu enigszins netjes, ze kunnen wat meer gaan leven wanneer sommigen gedraaid zijn of sommigen wat meer omhoog of omlaag staan.
+- Niet alle teksten gaan goed mee wanneer het scherm kleiner wordt, dit moet verbeterd worden.
+- Koppen en links moeten op de voiceover duidelijk uitleggen wat ze zijn en waar zij heen leiden.
+- "terug naar posterwand" staat nu heel erg vaak in de links, ik kan deze sticky maken waardoor die maar 1x terugkomt.
+- De website opent nu op dark, ongeacht de computerinstellingen van de gebruiker. De website zou moeten openen op het voorkeursthema van de gebruiker.
+- Het formulier moet kunnen versturen en de checkboxes moeten een andere tekst.
+- Er zit niks van de elementen van de posters in de artiestenpaginas, ik zou een extra dingetje per artiestenpagina kunnen toevoegen die past bij de poster van de artiest.
+
+Ik wil deze feedback zo snel mogelijk gaan verwerken in mijn website.
+
+## Proces website update 11 December
 
 Ik heb de posters in een grid gezet. Eerst waren alle posters met percentages verdeeld over het scherm. Ik heb feedback van een docent gekregen dat een grid beter zou werken, dit is netter en werkt beter voor verschillende schermgroottes. Ik heb dus drie varianten gemaakt, voor 700px of kleiner, tussen 700 en 1000px en groter dan 1000px schermen. Hiervoor heb ik een grid gebruikt met met grid areas het per scherm aangepast.
 
