@@ -63,6 +63,13 @@ h2 {
   font-variation-settings:
     "wght" 151,
     "SRFS" 60;
+  transition: 1s;
+
+  &:hover {
+    font-variation-settings:
+      "wght" 900,
+      "SRFS" 125;
+  }
 }
 .links {
   text-align: right;

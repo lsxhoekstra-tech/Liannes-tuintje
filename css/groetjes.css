@@ -1,0 +1,15 @@
+svg {
+  fill: white;
+  stroke: hotpink;
+  stroke-width: 3;
+}
+svg {
+  /* Nieuw: de maat op de pagina */
+  display: block;
+  height: 90vh;
+  margin: auto;
+
+  fill: white;
+  stroke: crimson;
+  stroke-width: 3;
+}

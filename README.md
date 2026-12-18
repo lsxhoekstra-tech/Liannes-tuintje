@@ -1,3 +1,21 @@
+## Practicum variabele fonts
+
+Oefening 1
+Ik heb geleerd over hoe fonts verschillende varianten hebben en hoe je deze kan toepassen met behulp van de website wakamaifondue. Dat heb ik in de eerste oefening gedaan, hier heb ik ook met paletten gewerkt.
+<img src="readme-images/DynaPuff.png">
+<img src="readme-images/Honk.png">
+<img src="readme-images/RocherColor.png">
+
+Oefening 2
+Hier heb ik geleerd over transitions die ik daarna heb toegepast op de woorden.
+<img src="readme-images/Overzichtletters.png">
+<img src="readme-images/cheeeze.png">
+
+## Les 18 December
+
+In de les hebben we een kerstkaar gemaakt met SVG. Ik heb de kerstkaart later nog een blauw kleurtje gegeven want dat vond ik leuk.
+<img src="readme-images/kerstkaart.png">
+
 ## Proces website update 17 December
 
 Een van mijn eerder benoemde feedbackpunten was om de posterwand wat levender te maken door sommige posters te draaien of met translate was te verplaatsen. Dit heb ik gedaan, maar in kleinere schermen functioneerd het nog niet helemaal want sommige posters vallen nu een beetje over elkaar heen. Hier wil ik dus nog aan werken.
